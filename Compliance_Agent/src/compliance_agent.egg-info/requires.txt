@@ -1,0 +1,16 @@
+openai>=1.51.0
+pydantic>=2.9.2
+PyYAML>=6.0.2
+pypdf>=5.0.1
+python-dotenv>=1.0.1
+colorama>=0.4.6
+python-docx>=1.1.2
+openpyxl>=3.1.5
+reportlab>=4.2.5
+streamlit>=1.38.0
+
+[:platform_system == "Windows"]
+pywin32>=308
+
+[dev]
+pytest>=8.3.3
